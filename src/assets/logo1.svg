@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 462 64" height="56" role="img" aria-label="Playmonetix">
+  <defs>
+    <clipPath id="cut"><rect x="-20" y="0" width="80" height="40"/></clipPath>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.55" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="6" width="52" height="52" rx="15" fill="url(#brand)"/>
+  <circle cx="30" cy="32" r="17" fill="#FFFFFF"/>
+  <path d="M25 23L39 32L25 41Z" fill="#4F46E5" stroke="#4F46E5" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="none" stroke-width="9" stroke-linecap="butt" stroke-linejoin="miter">
+    <g transform="translate(76 12)" clip-path="url(#cut)" stroke="#A3A9FF"><path d="M4.5 40V4.5H16.5A9 9 0 0 1 16.5 22.5H4.5"/></g>
+    <g transform="translate(112 12)" clip-path="url(#cut)" stroke="#A3A9FF"><path d="M4.5 0V35.5H22"/></g>
+    <g transform="translate(140 12)" clip-path="url(#cut)" stroke="#A3A9FF"><path d="M5.2 40L20.5 -6M30.8 40L15.5 -6M10 26H26"/></g>
+    <g transform="translate(182 12)" clip-path="url(#cut)" stroke="#A3A9FF"><path d="M5.3 -2L18 20L30.7 -2M18 20V40"/></g>
+    <g transform="translate(224 12)" clip-path="url(#cut)" stroke="#FFFFFF"><path d="M4.5 40V0M4.5 -2L18 22L31.5 -2M31.5 0V40"/></g>
+    <g transform="translate(266 12)" clip-path="url(#cut)" stroke="#FFFFFF"><rect x="4.5" y="4.5" width="23" height="31" rx="11.5"/></g>
+    <g transform="translate(304 12)" clip-path="url(#cut)" stroke="#FFFFFF"><path d="M4.5 40V0M4.5 -2L27.5 42M27.5 40V0"/></g>
+    <g transform="translate(342 12)" clip-path="url(#cut)" stroke="#FFFFFF"><path d="M24 4.5H4.5V35.5H24M4.5 20H21"/></g>
+    <g transform="translate(372 12)" clip-path="url(#cut)" stroke="#FFFFFF"><path d="M0 4.5H32M16 4.5V40"/></g>
+    <g transform="translate(410 12)" clip-path="url(#cut)" stroke="#FFFFFF"><path d="M4.5 0V40"/></g>
+    <g transform="translate(425 12)" clip-path="url(#cut)" stroke="#FFFFFF"><path d="M5.3 -2L30.7 42M30.7 -2L5.3 42"/></g>
+  </g>
+</svg>
