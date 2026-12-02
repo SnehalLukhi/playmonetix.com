@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Clock, Mail, MapPin, Send } from 'lucide-react'
+import { Clock, Mail, Send } from 'lucide-react'
 import AnimatedSection from '../components/AnimatedSection'
 import Faq from '../components/Faq'
 import Gradient from '../components/Gradient'
@@ -49,12 +49,6 @@ const Contact = () => {
       t: 'Email',
       note: 'Send us an email anytime',
       body: <a className="wrap-safe font-semibold text-primary-700 underline decoration-primary-300 underline-offset-4 hover:text-primary-600" href={`mailto:${SITE.email}`}>{SITE.email}</a>,
-    },
-    {
-      icon: MapPin,
-      t: 'Address',
-      note: 'Visit our office',
-      body: <address className="not-italic text-ink-600">{SITE.addressLines.map((l) => <span key={l} className="block">{l}</span>)}</address>,
     },
     {
       icon: Clock,

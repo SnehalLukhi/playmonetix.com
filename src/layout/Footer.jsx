@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, ArrowUp, Clock, Heart, Mail, MapPin } from 'lucide-react'
+import { ArrowRight, ArrowUp, Clock, Heart, Mail } from 'lucide-react'
 import Logo from '../components/Logo'
 import { FOOTER_SERVICES, NAV, SITE } from '../data/site'
 import { isEmail } from '../utils/validate'
@@ -111,14 +111,6 @@ const Footer = () => {
             <li className="flex items-start gap-3">
               <span className={iconTile}><Mail className="h-4 w-4 text-primary-300" aria-hidden="true" /></span>
               <a href={`mailto:${SITE.email}`} className="wrap-safe pt-2 hover:text-white">{SITE.email}</a>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className={iconTile}><MapPin className="h-4 w-4 text-primary-300" aria-hidden="true" /></span>
-              <address className="pt-1 not-italic leading-relaxed">
-                {SITE.addressLines.map((l) => (
-                  <span key={l} className="block">{l}</span>
-                ))}
-              </address>
             </li>
             <li className="flex items-start gap-3">
               <span className={iconTile}><Clock className="h-4 w-4 text-primary-300" aria-hidden="true" /></span>
