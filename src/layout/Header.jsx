@@ -2,8 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { ArrowRight, ChevronDown, Mail, MapPin, Menu, X } from 'lucide-react'
-import logo from '../assets/logo.svg'
-import logoDark from '../assets/logo1.svg'
+import Logo from '../components/Logo'
 import { HEADER_SERVICES, NAV, SITE } from '../data/site'
 import { SERVICE_ICONS } from '../data/icons'
 
@@ -98,8 +97,8 @@ const Header = () => {
           }`}
         >
           <div className={`flex items-center justify-between gap-3 pl-4 pr-2 transition-all duration-300 sm:pl-6 sm:pr-2.5 ${scrolled ? 'h-14' : 'h-[60px]'}`}>
-            <Link to="/" aria-label="Playmonetix home" className="shrink-0">
-              <img src={logo} alt="Playmonetix" className="h-8 w-auto sm:h-9" width="320" height="44" />
+            <Link to="/" aria-label="Playmonetix home" className="flex h-10 shrink-0 items-center sm:h-11">
+              <Logo onWhite className="h-6 sm:h-7" />
             </Link>
 
             <div className="hidden items-center gap-0.5 lg:flex">
@@ -216,7 +215,7 @@ const Header = () => {
               <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-[#7657F5]/40 blur-3xl" aria-hidden="true" />
               <div className="relative flex h-16 shrink-0 items-center justify-between border-b border-white/10 px-5">
                 <Link to="/" aria-label="Playmonetix home">
-                  <img src={logoDark} alt="Playmonetix" className="h-8 w-auto" width="320" height="44" />
+                  <Logo className="h-5" />
                 </Link>
                 <button
                   type="button"

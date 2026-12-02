@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, ArrowUp, Clock, Heart, Mail, MapPin } from 'lucide-react'
-import logo from '../assets/logo1.svg'
+import Logo from '../components/Logo'
 import { FOOTER_SERVICES, NAV, SITE } from '../data/site'
 import { isEmail } from '../utils/validate'
 import { track } from '../utils/tracking'
@@ -75,7 +75,7 @@ const Footer = () => {
       <div className="container-p relative grid gap-12 py-14 sm:py-16 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <Link to="/" aria-label="Playmonetix home" className="inline-block">
-            <img src={logo} alt="Playmonetix" className="h-10 w-auto" width="360" height="50" />
+            <Logo className="h-7 sm:h-8" />
           </Link>
           <p className="mt-6 max-w-md text-base leading-relaxed text-ink-300">
             Digital marketing and monetisation studio helping brands acquire customers, increase conversions, and grow revenue
