@@ -36,7 +36,7 @@ export const HOME_SERVICES = [
       "Compliance & scrub protection",
       "Price‑map routing"
     ],
-    "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=300&fit=crop",
+    "image": "https://images.unsplash.com/photo-1607703703674-df96af81dffa?w=400&h=300&fit=crop",
     "link": "/service/search-arbitrage",
     "span": "lg:col-span-2"
   },
@@ -50,7 +50,7 @@ export const HOME_SERVICES = [
       "LinkedIn B2B lead gen",
       "Influencer & UGC"
     ],
-    "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400&h=300&fit=crop",
+    "image": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=400&h=300&fit=crop",
     "link": "/service/social-media-marketing",
     "span": ""
   },
@@ -64,7 +64,7 @@ export const HOME_SERVICES = [
       "Funnel Optimization",
       "Landing Pages"
     ],
-    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop",
+    "image": "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=400&h=300&fit=crop",
     "link": "/service",
     "span": ""
   },
@@ -78,7 +78,7 @@ export const HOME_SERVICES = [
       "Subscriptions & paywalls",
       "Yield analytics"
     ],
-    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&h=300&fit=crop",
+    "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=400&h=300&fit=crop",
     "link": "/service/monetisation",
     "span": "lg:col-span-2"
   },
@@ -92,7 +92,7 @@ export const HOME_SERVICES = [
       "Lead gen funnels",
       "Affiliate & E‑com growth"
     ],
-    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
+    "image": "https://images.unsplash.com/photo-1557838923-2985c318be48?w=400&h=300&fit=crop",
     "link": "/service/digitalmarketing",
     "span": ""
   },
@@ -106,7 +106,7 @@ export const HOME_SERVICES = [
       "Viral Marketing",
       "Scaling Systems"
     ],
-    "image": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=400&h=300&fit=crop",
+    "image": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=400&h=300&fit=crop",
     "link": "/service",
     "span": ""
   }
@@ -181,25 +181,25 @@ export const HOME_ENGINE = [
     "title": "Paid Media",
     "description": "ROAS‑driven campaigns on Google, Meta and LinkedIn with continuous creative testing.",
     "icon": "Target",
-    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=300&h=200&fit=crop"
+    "image": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=300&h=200&fit=crop"
   },
   {
     "title": "SEO Growth",
     "description": "Technical fixes, topical maps and content velocity to capture high‑intent demand.",
     "icon": "Search",
-    "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=300&h=200&fit=crop"
+    "image": "https://images.unsplash.com/photo-1553484771-371a605b060b?w=300&h=200&fit=crop"
   },
   {
     "title": "CRO & Experimentation",
     "description": "A/B tests, funnel analysis and UX improvements for higher conversion rates.",
     "icon": "MousePointer",
-    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=300&h=200&fit=crop"
+    "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=300&h=200&fit=crop"
   },
   {
     "title": "Affiliate Monetisation",
     "description": "Partner sourcing, payout optimization and tracking to add incremental revenue.",
     "icon": "DollarSign",
-    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=200&fit=crop"
+    "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=300&h=200&fit=crop"
   }
 ]
 

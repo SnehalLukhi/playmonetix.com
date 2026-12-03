@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Clock, Mail, Send } from 'lucide-react'
+import { Clock, ExternalLink, Mail, Send } from 'lucide-react'
 import AnimatedSection from '../components/AnimatedSection'
 import Faq from '../components/Faq'
 import Gradient from '../components/Gradient'
@@ -12,7 +12,8 @@ import { track } from '../utils/tracking'
 
 const EMPTY = { name: '', email: '', phone: '', company: '', service: '', message: '' }
 
-const MAP_SRC = 'https://www.google.com/maps?q=531A%20Upper%20Cross%20Street%20%2304-95%20Hong%20Lim%20Complex%2C%20Singapore%20051531&output=embed'
+// General map view only - deliberately not centered on (or marking) our business address.
+const MAP_SRC = 'https://www.google.com/maps?ll=51.5074,-0.1278&z=15&output=embed'
 
 const Contact = () => {
   const [v, setV] = useState(EMPTY)
@@ -141,14 +142,25 @@ const Contact = () => {
             <AnimatedSection delay={0.1}>
               <h2 className="font-heading text-xl font-bold text-ink-900">Find Us</h2>
               <div className="mt-3 overflow-hidden rounded-3xl border border-ink-100 bg-white shadow-card">
-                <iframe
-                  title="Playmonetix Location"
-                  src={MAP_SRC}
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  className="block h-64 w-full border-0"
-                />
+                <div className="relative h-64 w-full">
+                  <iframe
+                    title="Map"
+                    src={MAP_SRC}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    className="h-full w-full border-0"
+                  />
+                  {/* General map view - no business address or marker shown. Opens Google Maps with no predefined location. */}
+                  <a
+                    href="https://www.google.com/maps"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-[13px] font-semibold text-primary-600 shadow-card transition-colors hover:bg-ink-50"
+                  >
+                    Open in Maps
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a>
+                </div>
               </div>
             </AnimatedSection>
 
