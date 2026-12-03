@@ -348,7 +348,7 @@ export const SERVICE_LIST = [
       "LTV-driven optimizations"
     ],
     "price": "Custom rev-share / fixed + performance",
-    "image": "https://images.unsplash.com/photo-1553532435-93d532a45f54?w=400&h=300&fit=crop",
+    "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=400&h=300&fit=crop",
     "link": "/service/search-arbitrage"
   },
   {
